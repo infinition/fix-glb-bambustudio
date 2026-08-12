@@ -1,3 +1,5 @@
+<img width="349" height="355" alt="d" src="https://github.com/user-attachments/assets/ef7f0d2d-f3f8-4d2c-9f80-aae7382bd68b" />
+
 # Fix GLB for Bambu Studio
 
 [English](#english) | [Français](#francais)
