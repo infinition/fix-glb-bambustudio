@@ -1,0 +1,22 @@
+# Python outputs & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python-version
+
+# Output directories & test files
+out/
+*.bak
+*.tmp
+*.tmp.glb
+*_fixed.glb
+*.3mf
+*.stl
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.vs/
+[Tt]humbs.db
+.DS_Store
